@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>無料体験の予約｜Hibi Fit はじめてのパーソナルジム</title>
+<meta name="description" content="Hibi Fit の無料体験の予約フォームです。手ぶらでOK。むりな勧誘はしません。">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1F63D6">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&amp;family=Outfit:wght@200;300;600;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/reserve.js" defer></script>
+</head>
+<body class="reserve-page">
+<div class="page">
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="logo" href="index.html" aria-label="Hibi Fit トップへ">
+      <svg aria-hidden="true" width="34" height="34" viewBox="0 0 120 120"><rect x="14" y="8" width="92" height="104" rx="26" fill="none" stroke="#1B2430" stroke-width="10"/><path d="M14 60 H106" stroke="#1B2430" stroke-width="10"/><path d="M34 44 L52 30 L66 38 L88 22" fill="none" stroke="#1F63D6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="logo__name">Hibi Fit</span>
+      <span class="logo__tagline">はじめての<wbr>人の<wbr>パーソナルジム</span>
+    </a>
+    <a class="back-link" href="index.html">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>トップへ<wbr>戻る</a>
+  </div>
+</header>
+
+<main class="reserve">
+  <div class="reserve__inner">
+    <div class="section-head reserve__head">
+      <p class="eyebrow rise">はじめての<wbr>日は、<wbr>手ぶらで<wbr>OK</p>
+      <h1 class="section-title rise d1">無料体験の<wbr>予約</h1>
+      <p class="reserve__lead rise d2"><span class="phrase">来られる<wbr>日時を<wbr>えらんで、</span><span class="phrase">送信してください。</span><br><span class="phrase">むりな<wbr>勧誘は<wbr>しません。</span></p>
+    </div>
+
+    <p class="demo-note" role="note">※架空の<wbr>ジムの<wbr>練習作品です。<wbr>入力した<wbr>内容は、<wbr>どこにも<wbr>送信・<wbr>保存されません。</p>
+
+    <form class="reserve-form" id="reserve-form" novalidate>
+      <p class="reserve-form__legend-note"><span class="req">必須</span> の<wbr>項目は、<span class="phrase">かならず<wbr>入力してください。</span></p>
+
+      <div class="field">
+        <label class="field__label" for="name">お名前 <span class="req">必須</span></label>
+        <input class="field__input" id="name" name="name" type="text" autocomplete="name" required placeholder="例）日々 花子">
+        <p class="field__error" id="name-error" hidden>お名前を<wbr>入力してください。</p>
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="email">メールアドレス <span class="req">必須</span></label>
+        <input class="field__input" id="email" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="例）hanako@example.com">
+        <p class="field__error" id="email-error" hidden>メールアドレスを<wbr>正しく<wbr>入力してください。</p>
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="tel">電話番号 <span class="opt">任意</span></label>
+        <input class="field__input" id="tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="例）090-0000-0000">
+      </div>
+
+      <fieldset class="field">
+        <legend class="field__label">第1希望の<wbr>日時 <span class="req">必須</span></legend>
+        <div class="field__row">
+          <div class="field__col">
+            <label class="field__sub" for="date1">日に<wbr>ち</label>
+            <select class="field__input" id="date1" name="date1" required data-date-select>
+              <option value="">えらんでください</option>
+            </select>
+          </div>
+          <div class="field__col">
+            <label class="field__sub" for="time1">時間帯</label>
+            <select class="field__input" id="time1" name="time1" required>
+              <option value="">えらんでください</option>
+              <option>午前</option>
+              <option>午後</option>
+              <option>夕方以降</option>
+            </select>
+          </div>
+        </div>
+        <p class="field__error" id="date1-error" hidden>第1希望の<wbr>日にちと<wbr>時間帯を<wbr>えらんでください。</p>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend class="field__label">第2希望の<wbr>日時 <span class="opt">任意</span></legend>
+        <div class="field__row">
+          <div class="field__col">
+            <label class="field__sub" for="date2">日に<wbr>ち</label>
+            <select class="field__input" id="date2" name="date2" data-date-select>
+              <option value="">えらんでください</option>
+            </select>
+          </div>
+          <div class="field__col">
+            <label class="field__sub" for="time2">時間帯</label>
+            <select class="field__input" id="time2" name="time2">
+              <option value="">えらんでください</option>
+              <option>午前</option>
+              <option>午後</option>
+              <option>夕方以降</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend class="field__label">いちばんの<wbr>目的 <span class="opt">任意</span></legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="purpose" value="diet"><span>ダイエット</span></label>
+          <label class="choice"><input type="radio" name="purpose" value="posture"><span>姿勢・<wbr>肩こり</span></label>
+          <label class="choice"><input type="radio" name="purpose" value="stamina"><span>体力づくり</span></label>
+          <label class="choice"><input type="radio" name="purpose" value="bodymake"><span>ボディメイク</span></label>
+          <label class="choice"><input type="radio" name="purpose" value="undecided"><span>まだ<wbr>決めていない</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend class="field__label">トレーナーの<wbr>希望 <span class="opt">任意</span></legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="trainer" value="any" checked><span>希望なし</span></label>
+          <label class="choice"><input type="radio" name="trainer" value="female"><span>女性の<wbr>トレーナー</span></label>
+          <label class="choice"><input type="radio" name="trainer" value="male"><span>男性の<wbr>トレーナー</span></label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label class="field__label" for="message">気に<wbr>なる<wbr>ことや、<wbr>ご質問 <span class="opt">任意</span></label>
+        <textarea class="field__input field__input--textarea" id="message" name="message" rows="5" placeholder="例）運動は、ほぼはじめてです。&#10;腰に不安があります。"></textarea>
+      </div>
+
+      <div class="reserve-form__submit">
+        <button class="btn btn--primary btn--lg reserve-form__btn" type="submit">この<wbr>内容で<wbr>予約する
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <noscript><p class="demo-note">このフォームは JavaScript をオンにすると動きます。</p></noscript>
+    </form>
+
+    <div class="reserve-done" id="reserve-done" tabindex="-1" hidden>
+      <svg aria-hidden="true" width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#1F63D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-7"/></svg>
+      <h2 class="reserve-done__title">予約を<wbr>受け付けました</h2>
+      <p class="reserve-done__text"><span class="phrase">ご入力<wbr>ありがとう<wbr>ございます。</span><span class="phrase">当日は、<wbr>手ぶらで<wbr>お越しください。</span></p>
+      <p class="demo-note">※練習作品の<wbr>ため、<wbr>実際には<wbr>予約されていません。<wbr>メールも<wbr>届きません。</p>
+      <a class="btn btn--primary btn--lg" href="index.html">トップへ<wbr>戻る</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner site-footer__inner--plain">
+    <span class="site-footer__logo"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 120 120"><rect x="14" y="8" width="92" height="104" rx="26" fill="none" stroke="#fff" stroke-width="10"/><path d="M14 60 H106" stroke="#fff" stroke-width="10"/><path d="M34 44 L52 30 L66 38 L88 22" fill="none" stroke="#7FB0F5" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>Hibi Fit</span>
+    <span><span class="phrase">東京都ひびの<wbr>区あさひ町2-8-1</span> <span class="phrase">ひびの<wbr>ビル3F</span>　<span class="phrase">ひびの<wbr>駅から<wbr>徒歩3分</span>　<span class="phrase">※架空の<wbr>ジムの<wbr>練習作品です</span></span>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>

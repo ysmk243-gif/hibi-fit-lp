@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hibi Fit はじめてのパーソナルジム</title>
+<meta name="description" content="運動がにがてな人のための、パーソナルジム。トレーナーがとなりで、フォームも食事もいっしょに考えます。ウェアもシューズも貸し出しなので、手ぶらで来られます。">
+<meta name="theme-color" content="#1F63D6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hibi Fit はじめてのパーソナルジム">
+<meta property="og:description" content="運動がにがてな人のための、パーソナルジム。無料体験は手ぶらでOK。">
+<!-- 公開するURLが決まったら、og:url と og:image（絶対URL）を追加する -->
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&amp;family=Outfit:wght@200;300;600;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<div class="page">
+
+<!-- ヘッダー：白・半透明で常に読める -->
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="logo" href="#top" aria-label="Hibi Fit トップへ">
+      <svg aria-hidden="true" width="34" height="34" viewBox="0 0 120 120"><rect x="14" y="8" width="92" height="104" rx="26" fill="none" stroke="#1B2430" stroke-width="10"/><path d="M14 60 H106" stroke="#1B2430" stroke-width="10"/><path d="M34 44 L52 30 L66 38 L88 22" fill="none" stroke="#1F63D6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="logo__name">Hibi Fit</span>
+      <span class="logo__tagline">はじめての<wbr>人の<wbr>パーソナルジム</span>
+    </a>
+    <nav class="global-nav" aria-label="ページ内メニュー">
+      <a href="#purpose">目的から<wbr>選ぶ</a>
+      <a href="#reason">選ばれる<wbr>理由</a>
+      <a href="#price">料金</a>
+      <a href="#faq">よく<wbr>ある<wbr>質問</a>
+      <a class="btn btn--header" href="reserve.html">無料体験を<wbr>予約する</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ファーストビュー：画面いっぱいの写真（3枚が切り替わる）の上に文字 -->
+<section id="top" class="hero" aria-label="ファーストビュー">
+  <div class="hero__slides">
+    <picture class="hero__slide is-active">
+      <source media="(max-width: 767px)" srcset="assets/photos/hero-01-tall-750.webp 750w, assets/photos/hero-01-tall-1024.webp 1024w" sizes="100vw">
+      <img src="assets/photos/hero-01-wide-1536.webp" srcset="assets/photos/hero-01-wide-960.webp 960w, assets/photos/hero-01-wide-1536.webp 1536w" sizes="100vw" alt="ケーブルマシンでトレーニングする女性と、笑顔で声をかけるトレーナー" width="1536" height="1024" fetchpriority="high">
+    </picture>
+    <picture class="hero__slide">
+      <source media="(max-width: 767px)" srcset="assets/photos/hero-02-tall-750.webp 750w, assets/photos/hero-02-tall-1024.webp 1024w" sizes="100vw">
+      <img src="assets/photos/hero-02-wide-1536.webp" srcset="assets/photos/hero-02-wide-960.webp 960w, assets/photos/hero-02-wide-1536.webp 1536w" sizes="100vw" alt="ケトルベルを持ってスクワットする女性と、となりでお手本を見せるトレーナー" width="1536" height="1024" loading="lazy" decoding="async">
+    </picture>
+    <picture class="hero__slide">
+      <source media="(max-width: 767px)" srcset="assets/photos/hero-03-tall-750.webp 750w, assets/photos/hero-03-tall-1024.webp 1024w" sizes="100vw">
+      <img src="assets/photos/hero-03-wide-1536.webp" srcset="assets/photos/hero-03-wide-960.webp 960w, assets/photos/hero-03-wide-1536.webp 1536w" sizes="100vw" alt="トレーニングの合間にベンチで休みながら、トレーナーと笑って話す女性" width="1536" height="1024" loading="lazy" decoding="async">
+    </picture>
+  </div>
+  <div class="hero__veil" aria-hidden="true"></div>
+
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow rise">運動がにがてな<wbr>人の<wbr>ための、<wbr>パーソナルジム</p>
+      <h1 class="hero__title rise d1"><span class="nowrap">はじめての<wbr>運動を、</span><br><span class="nowrap">たのしい<wbr>習慣に。</span></h1>
+      <p class="hero__lead rise d2">トレーナーがとなりで、<wbr>フォームも<wbr>食事も<wbr>いっしょに<wbr>考えます。<wbr>ウェアも<wbr>シューズも<wbr>貸し出しなので、<wbr>手ぶらで<wbr>来られます。</p>
+      <div class="hero__actions rise d3">
+        <a class="btn btn--primary btn--lg" href="reserve.html">無料体験を<wbr>予約する
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <span class="hero__price">月々 <b>16,500</b> 円〜<small>（税込）</small></span>
+      </div>
+      <ul class="chips rise d4">
+        <li>手ぶらで<wbr>OK</li>
+        <li>完全個室</li>
+        <li>食事の<wbr>アドバイスつき</li>
+      </ul>
+      <div class="hero__badge rise d4">
+        <p class="hero__badge-label">はじめての<br>人の<wbr>割合</p>
+        <p class="hero__badge-value">82<span>%</span></p>
+      </div>
+    </div>
+
+
+    <div class="hero__controls" role="group" aria-label="写真の切り替え" hidden>
+      <button class="hero__dot is-active" type="button" aria-label="1枚目の写真を表示" aria-current="true"></button>
+      <button class="hero__dot" type="button" aria-label="2枚目の写真を表示"></button>
+      <button class="hero__dot" type="button" aria-label="3枚目の写真を表示"></button>
+      <button class="hero__toggle" type="button" aria-label="写真の自動切り替えを止める">
+        <svg class="icon-pause" aria-hidden="true" width="12" height="12" viewBox="0 0 12 12"><rect x="2" y="1" width="3" height="10" rx="1"/><rect x="7" y="1" width="3" height="10" rx="1"/></svg>
+        <svg class="icon-play" aria-hidden="true" width="12" height="12" viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- 悩み：暗くして、次で明るくなる -->
+<section class="worry">
+  <div class="worry__inner">
+    <div class="reveal">
+      <p class="en-label en-label--dark">WORRY</p>
+      <h2 class="section-title worry__title"><span class="phrase">こんな<wbr>こと、</span><span class="phrase">ありませんか？</span></h2>
+    </div>
+    <ul class="worry__list">
+      <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7FB0F5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/></svg><span><span class="phrase">何から<wbr>始めればいいか、</span><span class="phrase">わからない</span></span></li>
+      <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7FB0F5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/></svg>ジムの<wbr>雰囲気が、<wbr>ちょっと<wbr>こわい</li>
+      <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7FB0F5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/></svg>ひとりだと、<wbr>いつも<wbr>続かない</li>
+      <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7FB0F5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/></svg>食べる<wbr>量は、<wbr>へらしたくない</li>
+      <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7FB0F5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/></svg>肩こりや<wbr>腰の<wbr>重さが<wbr>気に<wbr>なる</li>
+      <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7FB0F5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/></svg><span><span class="phrase">体重は<wbr>へっても、</span><span class="phrase">見た<wbr>目が<wbr>変わらない</span></span></li>
+    </ul>
+    <svg class="worry__arrow" aria-hidden="true" width="28" height="56" viewBox="0 0 28 56" fill="none" stroke="#7FB0F5" stroke-width="2" stroke-linecap="round"><path d="M14 2v48M4 40l10 12 10-12"/></svg>
+    <p class="worry__answer reveal"><span class="phrase">その<wbr>お悩み、</span><span class="phrase"><span class="worry__brand">Hibi Fit</span>が<wbr>いっしょに</span><span class="phrase">解決します。</span></p>
+  </div>
+</section>
+
+<!-- 目的から選ぶ -->
+<section id="purpose" class="purpose">
+  <p class="watermark watermark--purpose" aria-hidden="true">Purpose</p>
+  <div class="purpose__inner">
+    <div class="section-head reveal">
+      <p class="eyebrow">あなたは、<wbr>どれ？</p>
+      <h2 class="section-title">目的から、<wbr>えらべます</h2>
+    </div>
+    <div class="purpose__grid">
+      <a class="card purpose-card" href="reserve.html?purpose=diet">
+        <div class="photo purpose-card__photo"><img src="assets/photos/purpose-diet.webp" alt="トレッドミルで早歩きする女性と、横で声をかけるトレーナー" width="800" height="600" loading="lazy" decoding="async"></div>
+        <div class="purpose-card__body"><p class="purpose-card__en">DIET</p><h3>ダイエット</h3><p>食べながら、<wbr>むりなく<wbr>体重を<wbr>落としたい<wbr>人に。</p></div>
+      </a>
+      <a class="card purpose-card" href="reserve.html?purpose=posture">
+        <div class="photo purpose-card__photo"><img src="assets/photos/purpose-posture.webp" alt="マットの上でトレーナーといっしょに背中を伸ばすストレッチをする女性" width="800" height="600" loading="lazy" decoding="async"></div>
+        <div class="purpose-card__body"><p class="purpose-card__en">POSTURE</p><h3>姿勢・<wbr>肩こり</h3><p>デスクワークで<wbr>固まった<wbr>体を、<wbr>ほぐ<wbr>して<wbr>整える。</p></div>
+      </a>
+      <a class="card purpose-card" href="reserve.html?purpose=stamina">
+        <div class="photo purpose-card__photo"><img src="assets/photos/purpose-stamina.webp" alt="ステップ台で踏み台昇降をする女性と、拍手で応援するトレーナー" width="800" height="600" loading="lazy" decoding="async"></div>
+        <div class="purpose-card__body"><p class="purpose-card__en">STAMINA</p><h3>体力づくり</h3><p>階段で<wbr>息が<wbr>切れない、<wbr>つかれにくい体へ。</p></div>
+      </a>
+      <a class="card purpose-card" href="reserve.html?purpose=bodymake">
+        <div class="photo purpose-card__photo"><img src="assets/photos/purpose-bodymake.webp" alt="マットの上でヒップリフトをする女性と、フォームを見るトレーナー" width="800" height="600" loading="lazy" decoding="async"></div>
+        <div class="purpose-card__body"><p class="purpose-card__en">BODY MAKE</p><h3>ボディメイク</h3><p>ヒップアップや<wbr>引きしめなど、<wbr>見た<wbr>目を<wbr>変えたい<wbr>人に。</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 2回目のファーストビュー：理念 -->
+<section class="concept">
+  <div class="photo concept__photo"><img src="assets/photos/concept-talk-1536.webp" srcset="assets/photos/concept-talk-960.webp 960w, assets/photos/concept-talk-1536.webp 1536w" sizes="100vw" alt="" width="1536" height="1024" loading="lazy" decoding="async"></div>
+  <div class="concept__veil" aria-hidden="true"></div>
+  <div class="concept__inner reveal">
+    <p class="en-label en-label--concept">OUR THOUGHT</p>
+    <h2 class="concept__title">ひとりで、<br>がんばらなくていい。</h2>
+    <p class="concept__text">運動が<wbr>続かないのは、<wbr>あなたのせいではありません。<wbr>わからない<wbr>ことを<wbr>聞ける<wbr>人と、<wbr>ちょっとたのしい<wbr>時間が<wbr>あれば、<wbr>運動は<wbr>毎日の<wbr>ふつうになります。<wbr>Hibi Fitは、<wbr>その<wbr>「となり」に<wbr>なる<wbr>ジムです。</p>
+  </div>
+</section>
+
+<!-- 選ばれる理由：左右交互 -->
+<section id="reason" class="reason">
+  <div class="reason__head section-head reveal">
+    <p class="eyebrow">はじめてでも、<wbr>つづく</p>
+    <h2 class="section-title"><span class="phrase">Hibi Fitが<wbr>選ばれる、</span><span class="phrase">3つの<wbr>理由</span></h2>
+  </div>
+  <div class="reason__list">
+    <div class="reason-item">
+      <div class="reason-item__text">
+        <p class="reason-item__num" aria-hidden="true">01</p>
+        <div class="reason-item__body reveal"><h3>トレーナーが、<br>ずっととなりに。</h3>
+        <p>1回の<wbr>トレーニングは、<wbr>はじめから<wbr>終わりまで<wbr>マンツーマン。<wbr>フォームの<wbr>くせや、<wbr>その<wbr>日の<wbr>体調を<wbr>見ながら、<wbr>メニューを<wbr>その<wbr>場で<wbr>変えていきます。</p></div>
+      </div>
+      <div class="photo reason-item__photo"><img src="assets/photos/reason-form-1200.webp" srcset="assets/photos/reason-form-720.webp 720w, assets/photos/reason-form-1200.webp 1200w" sizes="(max-width: 960px) 100vw, 560px" alt="ベンチプレスをする女性に、トレーナーがとなりでバーの高さを手で示している様子" width="1200" height="800" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="reason-item reason-item--reverse">
+      <div class="photo reason-item__photo"><img src="assets/photos/reason-meal-1200.webp" srcset="assets/photos/reason-meal-720.webp 720w, assets/photos/reason-meal-1200.webp 1200w" sizes="(max-width: 960px) 100vw, 560px" alt="ヘルシーな和の食事を、スマートフォンで撮ろうとしている手元" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="reason-item__text">
+        <p class="reason-item__num" aria-hidden="true">02</p>
+        <div class="reason-item__body reveal"><h3>食べるのを、<br>が<wbr>まんしない。</h3>
+        <p>毎日の<wbr>食事の<wbr>写真を<wbr>LINEで<wbr>送るだけ。<wbr>「何を<wbr>食べればいいか」を<wbr>トレーナーが<wbr>いっしょに<wbr>考えるので、<wbr>むりな<wbr>食事制限は<wbr>しません。</p></div>
+      </div>
+    </div>
+    <div class="reason-item">
+      <div class="reason-item__text">
+        <p class="reason-item__num" aria-hidden="true">03</p>
+        <div class="reason-item__body reveal"><h3>まわりの<wbr>目が、<br>気に<wbr>ならない。</h3>
+        <p>トレーニングは<wbr>すべて<wbr>完全個室。<wbr>ほかの<wbr>お客さんと<wbr>顔を<wbr>合わせないので、<wbr>運動が<wbr>はじめての<wbr>人でも<wbr>安心です。</p></div>
+      </div>
+      <div class="photo reason-item__photo"><img src="assets/photos/reason-room-1200.webp" srcset="assets/photos/reason-room-720.webp 720w, assets/photos/reason-room-1200.webp 1200w" sizes="(max-width: 960px) 100vw, 560px" alt="マシンとミラーのある、明るい完全個室のトレーニングルーム" width="1200" height="800" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 料金 -->
+<section id="price" class="price">
+  <p class="watermark watermark--price" aria-hidden="true">Price</p>
+  <div class="price__inner">
+    <div class="section-head reveal">
+      <p class="eyebrow">わかりやすい<wbr>料金</p>
+      <h2 class="section-title price__title">料金プラン</h2>
+      <p class="price__note"><span class="phrase">入会金・ウェアや<wbr>シューズの<wbr>レンタル代は</span> <span class="phrase">0円です。</span></p>
+    </div>
+    <div class="price__grid">
+      <div class="plan">
+        <p class="plan__name">おためしプラン</p><p class="plan__meta">月2回</p>
+        <p class="plan__price">月々 <b>16,500</b> 円<small>（税込）</small></p>
+        <p class="plan__text">まずは<wbr>運動に<wbr>なれたい<wbr>人に。</p>
+      </div>
+      <div class="plan plan--featured">
+        <p class="plan__tag">いちばん<wbr>人気</p>
+        <p class="plan__name">スタンダードプラン</p><p class="plan__meta">月4回・食事の<wbr>アドバイスつき</p>
+        <p class="plan__price">月々 <b>29,800</b> 円<small>（税込）</small></p>
+        <p class="plan__text">週1回で、<wbr>むりなく<wbr>体を<wbr>変えたい<wbr>人に。</p>
+      </div>
+      <div class="plan">
+        <p class="plan__name">しっかり<wbr>プラン</p><p class="plan__meta">月8回・食事の<wbr>アドバイスつき</p>
+        <p class="plan__price">月々 <b>55,000</b> 円<small>（税込）</small></p>
+        <p class="plan__text">短い<wbr>期間で<wbr>結果を<wbr>出したい<wbr>人に。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 体験の流れ -->
+<section class="flow">
+  <div class="flow__inner">
+    <div class="section-head reveal">
+      <p class="eyebrow">はじめての<wbr>日は</p>
+      <h2 class="section-title">無料体験の<wbr>流れ</h2>
+    </div>
+    <ol class="flow__list">
+      <li><p class="flow__num">01</p><h3>予約する</h3><p>フォームから、<wbr>来られる<wbr>日時を<wbr>えらびます。</p></li>
+      <li><p class="flow__num">02</p><h3>お話を<wbr>聞く</h3><p>なりたい<wbr>姿や、<wbr>今の<wbr>生活の<wbr>ことを<wbr>聞かせてください。</p></li>
+      <li><p class="flow__num">03</p><h3>体験トレーニング</h3><p>かんたんな<wbr>メニューから、<wbr>いっしょに<wbr>動いてみます。</p></li>
+      <li><p class="flow__num">04</p><h3>プランの<wbr>相談</h3><p>あなたに<wbr>合う<wbr>プランを<wbr>提案します。<wbr>その<wbr>場で<wbr>決めなくて<wbr>大丈夫です。</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- お客様の声 -->
+<section class="voice">
+  <div class="voice__inner">
+    <div class="section-head reveal">
+      <p class="eyebrow">VOICE</p>
+      <h2 class="section-title">お客様の<wbr>声</h2>
+    </div>
+    <div class="voice__grid">
+      <div class="voice-card">
+        <div class="voice-card__person"><div class="photo voice-card__avatar"><img src="assets/photos/voice-01.webp" alt="" width="168" height="168" loading="lazy" decoding="async"></div><p>30代・女性・ダイエット</p></div>
+        <p class="voice-card__text">ジムは<wbr>初めてで<wbr>不安でしたが、<wbr>トレーナーさんが<wbr>いつも笑<wbr>顔で<wbr>声を<wbr>かけてくれるので、<wbr>毎週の<wbr>時間が<wbr>たのしみに<wbr>なりました。<wbr>食事も、<wbr>むりなく<wbr>続けられています。</p>
+      </div>
+      <div class="voice-card">
+        <div class="voice-card__person"><div class="photo voice-card__avatar"><img src="assets/photos/voice-02.webp" alt="" width="168" height="168" loading="lazy" decoding="async"></div><p>20代・男性・姿勢・<wbr>肩こり</p></div>
+        <p class="voice-card__text">デスクワークで<wbr>肩こりが<wbr>つらかったのですが、<wbr>ストレッチと<wbr>軽い<wbr>トレーニングを<wbr>続ける<wbr>うちに、<wbr>朝の<wbr>体が<wbr>軽くなりました。<wbr>完全個室なので、<wbr>まわりの<wbr>目も<wbr>気に<wbr>なりません。</p>
+      </div>
+      <div class="voice-card">
+        <div class="voice-card__person"><div class="photo voice-card__avatar"><img src="assets/photos/voice-03.webp" alt="" width="168" height="168" loading="lazy" decoding="async"></div><p>20代・女性・ボディメイク</p></div>
+        <p class="voice-card__text">運動は<wbr>ずっと<wbr>苦手で<wbr>したが、<wbr>できる<wbr>ことから<wbr>少し<wbr>ずつ<wbr>進めてくれたので、<wbr>こわく<wbr>ありませんでした。<wbr>ヒップアップが<wbr>目標で、<wbr>今では<wbr>スクワットが<wbr>得意です。</p>
+      </div>
+    </div>
+    <p class="voice__note">※架空の<wbr>ジムの<wbr>ため、<wbr>お客様の<wbr>声は<wbr>イメージです。</p>
+  </div>
+</section>
+
+<!-- よくある質問 -->
+<section id="faq" class="faq">
+  <div class="faq__inner">
+    <div class="section-head faq__head reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="section-title">よく<wbr>ある<wbr>質問</h2>
+    </div>
+    <div class="faq__list">
+      <div class="faq-item"><p class="faq-item__q"><span>Q</span>運動が<wbr>まったく<wbr>できなくても<wbr>大丈夫？</p><p class="faq-item__a">大丈夫です。<wbr>今の<wbr>体力に<wbr>合わせて、<wbr>かんたんな<wbr>動きから<wbr>始めます。</p></div>
+      <div class="faq-item"><p class="faq-item__q"><span>Q</span>何を<wbr>持っていけばいい？</p><p class="faq-item__a">ウェア・シューズ・タオルは<wbr>貸し出しが<wbr>あるので、<wbr>手ぶらで<wbr>来られます。</p></div>
+      <div class="faq-item"><p class="faq-item__q"><span>Q</span>体験の<wbr>あと、<wbr>しつ<wbr>こく<wbr>勧誘されない？</p><p class="faq-item__a">しません。<wbr>プランの<wbr>ご説明だけして、<wbr>決めるのは<wbr>おうちに<wbr>帰ってからで<wbr>大丈夫です。</p></div>
+      <div class="faq-item"><p class="faq-item__q"><span>Q</span>トレーナーは<wbr>選べる？</p><p class="faq-item__a">性別などの<wbr>ご希望が<wbr>あれば、<wbr>予約の<wbr>ときに<wbr>お知らせ<wbr>ください。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 最後の申込 -->
+<section id="trial" class="trial">
+  <div class="trial__inner reveal">
+    <h2 class="trial__title">まずは<wbr>一回、<br><span class="phrase">からだを<wbr>動かしに</span><span class="phrase">きませんか。</span></h2>
+    <p class="trial__text">無料体験は<wbr>手ぶらで<wbr>OK。<wbr>むりな<wbr>勧誘は<wbr>しません。</p>
+    <a class="btn btn--white" href="reserve.html">無料体験を<wbr>予約する
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+  <p class="trial__watermark" aria-hidden="true">Hibi Fit</p>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <span class="site-footer__logo"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 120 120"><rect x="14" y="8" width="92" height="104" rx="26" fill="none" stroke="#fff" stroke-width="10"/><path d="M14 60 H106" stroke="#fff" stroke-width="10"/><path d="M34 44 L52 30 L66 38 L88 22" fill="none" stroke="#7FB0F5" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>Hibi Fit</span>
+    <span><span class="phrase">東京都ひびの<wbr>区あさひ町2-8-1</span> <span class="phrase">ひびの<wbr>ビル3F</span>　<span class="phrase">ひびの<wbr>駅から<wbr>徒歩3分</span>　<span class="phrase">※架空の<wbr>ジムの<wbr>練習作品です</span></span>
+  </div>
+</footer>
+
+</div>
+
+<!-- スマホのときだけ、画面の下に固定で出す予約ボタン -->
+<div class="sp-cta">
+  <a class="btn btn--primary sp-cta__btn" href="reserve.html">無料体験を<wbr>予約する
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</body>
+</html>

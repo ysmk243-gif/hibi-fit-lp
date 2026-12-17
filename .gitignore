@@ -1,0 +1,12 @@
+# 依存パッケージ（npm install で戻せる）
+node_modules/
+
+# 他社サイトのスクショ（参考用。公開しない）
+references/
+
+# 確認用スクショ
+screenshots/
+screenshot-pc.png
+screenshot-sp.png
+
+.DS_Store

@@ -1,0 +1,12 @@
+{
+  "name": "hibi-fit-tools",
+  "version": "1.0.0",
+  "description": "Hibi Fit LP の文章に改行位置（<wbr>）を入れる道具",
+  "scripts": {
+    "wbr": "node wbr.js"
+  },
+  "dependencies": {
+    "budoux": "^0.11.0"
+  },
+  "private": "true"
+}
