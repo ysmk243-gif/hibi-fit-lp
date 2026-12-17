@@ -2,6 +2,10 @@
 
 架空のパーソナルジム「Hibi Fit」のランディングページです。ポートフォリオ用の練習作品です。
 
+公開URL：https://ysmk243-gif.github.io/hibi-fit-lp/
+
+`main` に送ると、`hibi-fit-lp/` フォルダが GitHub Pages に自動で公開されます（`.github/workflows/pages.yml`）。
+
 ## フォルダ
 
 - `hibi-fit-lp/` … サイト本体（HTML / CSS / JS / WebP 写真）。`index.html` をブラウザで開くと見られます。
